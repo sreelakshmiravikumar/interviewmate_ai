@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question Bank</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <h1>Question Bank</h1>
+
+    <form id="addQuestionForm">
+        <textarea placeholder="Question text" id="questionText" required></textarea><br>
+        <select id="type" required>
+            <option value="">Select Type</option>
+            <option value="Technical">Technical</option>
+            <option value="HR">HR</option>
+            <option value="Aptitude">Aptitude</option>
+            <option value="Behavioral">Behavioral</option>
+        </select><br>
+        <select id="difficulty" required>
+            <option value="">Select Difficulty</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+        </select><br>
+        <input type="text" id="tags" placeholder="Tags comma separated"><br>
+        <button type="submit">Add Question</button>
+    </form>
+
+    <h2>All Questions</h2>
+    <div id="questionsList"></div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

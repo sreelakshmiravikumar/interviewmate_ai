@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InterviewMate AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="cw-header">
+  
+  <div class="logo-area">
+    <img src="images/logo.png" alt="Logo" class="logo">
+    <p class="slogan">InterviewMate AI</p>
+  </div>
+
+  <nav class="cw-nav">
+    <a href="#">Courses</a>
+    <a href="#">Live Classes</a>
+  </nav>
+
+  <div class="right-section">
+
+    <!-- Profile -->
+    <div class="profile-menu">
+      <button id="profileBtn">
+        <img src="images/userlogo.png" alt="User" id="profileIcon">
+      </button>
+
+      <div class="dropdown" id="dropdownMenu">
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="signup.html" id="signupLink">Sign Up</a>
+        <a href="userprofile.html" id="profileLink" style="display:none;">My Profile</a>
+        <a href="#" id="logoutLink" style="display:none;">Logout</a>
+      </div>
+    </div>
+
+    <!-- Theme -->
+    <button id="theme-toggle" class="btn btn-secondary">🌙</button>
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Welcome to InterviewMate AI</h2>
+    <p>Ace Your Interview With AI</p>
+  </div>
+</section>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="quote-card">
+    <h3>Quote of the Day</h3>
+    <p id="quoteText">Loading quote...</p>
+    <p id="quoteAuthor"></p>
+  </div>
+</aside>
+
+
+<!-- FEATURES -->
+<section class="features-section">
+  <h2 class="section-title">Our Features</h2>
+
+  <div class="cw-cards">
+    <div class="cw-card">
+      <h3>Feature One</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+
+    <div class="cw-card">
+      <h3>Feature Two</h3>
+      <p>Suspendisse potenti. Nunc vitae risus nec risus.</p>
+    </div>
+
+    <div class="cw-card">
+      <h3>Feature Three</h3>
+      <p>Praesent malesuada, lacus sit amet cursus commodo.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- VIDEO -->
+<div class="video-card">
+  <h1 class="classic-title">"Precision, Practice, and Performance — Powered by AI"</h1>
+  <p class="subtitle">Your personalized guide to interview success — anytime, anywhere.</p>
+  <hr>
+
+  <video width="640" controls>
+    <source src="images/video/intro.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+<!-- FOOTER -->
+<footer class="cw-footer">
+  <p>&copy; 2025 My Website | All Rights Reserved</p>
+</footer>
+
+<script src="js/home.js"></script>
+</body>
+</html>

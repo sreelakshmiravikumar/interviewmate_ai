@@ -1,0 +1,94 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Body background & padding */
+body {
+    background-color: #f4f4f4;
+    padding: 40px;
+}
+
+/* Header */
+header h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Form section */
+.form-section {
+    background-color: #fff;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+    margin-bottom: 15px;
+    color: #007BFF;
+    text-align: center;
+}
+
+form textarea,
+form select,
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form textarea:focus,
+form select:focus,
+form input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+form button {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* List section */
+.list-section {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.list-section h2 {
+    margin-bottom: 20px;
+    color: #007BFF;
+    text-align: center;
+}
+
+#questionsList p {
+    background-color: #fff;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid #007BFF;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    font-size: 15px;
+}
